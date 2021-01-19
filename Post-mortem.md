@@ -1,25 +1,29 @@
 Post Mortem - Loggbok
 
 
-Inledning
+#Inledning
+
 Målet med projektet var ett försöka skriva ett loggboks-program som fungerar som en typ av backend för att hantera information i form av loggdata. Det var tänkt att texten ska kunna ändras av andra användare (eller av den som skapade den). Information om detta ska sparas tillsammans med den ursprungliga datan.
 
 
-Bakgrund
+#Bakgrund
+
 Berätta om ditt planeringsarbete.
 Jag gjorde ett klassdiagram som jag följde(fick dock ändra på vissa saker för att det skulle bli enklare/fungerande).
 
 
 
-Positiva erfarenheter
+#Positiva erfarenheter
+
 Jag har blivit bättre på att planera och det gick ganska bra efter att jag fick hjälp. Det är ibland lite svårt att veta vart man ska börja, men när jag väl har en plan och vet ungefär vad jag ska göra så brukar det gå ganska bra rätt så fort. 
 
 
-Negativa erfarenheter
+#Negativa erfarenheter
+
 Det var extremt svårt att försöka fixa databasdelen och att veta exakt vad man ska göra från början. 
 
 
-Sammanfattning
+#Sammanfattning
 Min slutsats är att jag definitivt behöver mer träning, men att jag ändå börjar först mer och mer. Jag lyckades inte få till alla delar, men jag har ändå kommit en bit och det jag har gjort hitils förstår jag ganska bra. 
 
 
